@@ -2,7 +2,7 @@ Most of Floatl’s functionality is based on toggling CSS classes at specific mo
 
 A good implementation of the Floating Label pattern relies on the styling of the app. This includes using the correct fonts, letter spacing, responsive styling etc. Instead of relying on CSS overrides or bulky JS theming implementation, Floatl simply expects you to bring your own styling. 
 
-Take a look at the SCSS styling for the [example page](https://richardvenneman.github.io/floatl/) below (or [view the compiled CSS](https://github.com/richardvenneman/floatl/blob/gh-pages/stylesheets/floatl.css)).
+The following SCSS styling is used for the [example page](https://richardvenneman.github.io/floatl/) ([view the compiled CSS](https://github.com/richardvenneman/floatl/blob/gh-pages/stylesheets/floatl.css)). Copy and modify this to your liking.
 
 ```scss
 $font-size: 16px;
