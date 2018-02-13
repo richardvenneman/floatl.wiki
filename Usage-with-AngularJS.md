@@ -1,5 +1,3 @@
-# Usage with AngularJS
-
 After including the float.js, you can define and use the directive below:
 
 ```javascript
